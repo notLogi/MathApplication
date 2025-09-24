@@ -16,7 +16,7 @@ public class MathApp {
 
         //Question 3
         float radiusOfCircle = 7.25f;
-        System.out.println("The radius is: " + (Math.pow(radiusOfCircle, 2) * 3.14));
+        System.out.println("The radius is: " + (Math.pow(radiusOfCircle, 2) * Math.PI));
 
         //Question 4
         double rootOfNumber = 5.0;
